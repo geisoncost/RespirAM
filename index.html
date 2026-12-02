@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>RespirAM · Instalar o aplicativo</title>
+<meta name="description" content="Instale o aplicativo RespirAM, monitoramento e sinalização da qualidade do ar em ambientes abrigados.">
+<link rel="icon" href="icone.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+  :root { --petroleo:#0F4C5C; --verde:#5AD178; --amarelo:#F2B705; --vermelho:#E0533D; --fundo:#F6F7F5; --texto:#1E282C; --cinza:#5B6B70; }
+  * { box-sizing:border-box; }
+  body { margin:0; font-family:Outfit, system-ui, sans-serif; background:var(--fundo); color:var(--texto); }
+  .faixa { display:flex; height:8px; } .faixa i { flex:1; }
+  main { max-width:560px; margin:0 auto; padding:28px 18px 48px; }
+  header { display:flex; align-items:center; gap:14px; margin-bottom:8px; }
+  header img { width:56px; height:56px; border-radius:14px; background:var(--petroleo); }
+  h1 { font-size:2rem; margin:0; color:var(--petroleo); letter-spacing:-.5px; }
+  .sub { color:var(--cinza); margin:4px 0 22px; line-height:1.4; }
+  .card { background:#fff; border-radius:16px; padding:20px; margin-bottom:16px; box-shadow:0 1px 3px rgba(0,0,0,.06); }
+  .btn { display:block; text-align:center; background:var(--petroleo); color:#fff; text-decoration:none; font-weight:700;
+         font-size:1.15rem; padding:16px; border-radius:12px; }
+  .btn:active { opacity:.85; }
+  .nota { font-size:.9rem; color:var(--cinza); margin-top:10px; text-align:center; }
+  h2 { font-size:1.15rem; margin:0 0 10px; color:var(--petroleo); }
+  ol { margin:0; padding-left:1.2rem; line-height:1.55; } li { margin-bottom:6px; }
+  .tag { display:inline-block; font-size:.8rem; font-weight:600; padding:2px 10px; border-radius:99px; background:#EAF1F2; color:var(--petroleo); }
+  footer { color:var(--cinza); font-size:.85rem; line-height:1.5; margin-top:24px; }
+</style>
+</head>
+<body>
+<div class="faixa"><i style="background:var(--verde)"></i><i style="background:var(--amarelo)"></i><i style="background:var(--vermelho)"></i></div>
+<main>
+  <header>
+    <img src="icone.svg" alt="">
+    <h1>respirAM</h1>
+  </header>
+  <p class="sub">Monitoramento e sinalização da qualidade do ar em ambientes abrigados durante episódios de queimadas na Amazônia.</p>
+
+  <div class="card">
+    <a class="btn" href="https://github.com/geisoncost/RespirAM/releases/latest/download/RespirAM.apk">Baixar o app para Android</a>
+    <p class="nota">Arquivo RespirAM.apk · cerca de 30 MB · Android 7.0 ou mais recente</p>
+  </div>
+
+  <div class="card">
+    <h2>Como instalar no Android</h2>
+    <ol>
+      <li>Toque em <b>Baixar o app para Android</b> e aguarde o download.</li>
+      <li>Abra o arquivo <b>RespirAM.apk</b> pela notificação ou pela pasta Downloads.</li>
+      <li>Se aparecer o aviso de segurança, toque em <b>Configurações</b> e permita instalar apps desta fonte (o navegador ou o gerenciador de arquivos).</li>
+      <li>Volte e toque em <b>Instalar</b>.</li>
+      <li>Abra o RespirAM. Na tela <b>Conexão</b>, informe o endereço do servidor do RespirAM.</li>
+    </ol>
+  </div>
+
+  <div class="card">
+    <h2>Outras versões</h2>
+    <p style="margin:0 0 8px"><span class="tag">iPhone (iOS)</span> ainda não disponível para instalação.</p>
+    <p style="margin:0"><span class="tag">Navegador</span> versão web em preparação.</p>
+  </div>
+
+  <footer>
+    O nó RespirAM funciona sem internet: ele mesmo decide a cor do sinaleiro. O aplicativo mostra as leituras, os gráficos e as recomendações de saúde.<br>
+    Projeto da Mostra de Ciências e Tecnologia do Instituto 3M · 2026 · Fundação Matias Machline · Manaus – AM.<br>
+    Daniel Vinicius Severiano De Souza · Heitor Boaz Brandão Alves · Yuri Gabriel Bancayan Da Silva.
+  </footer>
+</main>
+</body>
+</html>
